@@ -1,0 +1,18 @@
+/* Estilo básico para visualización, reemplazar con imágenes reales */
+.placeholder-img {
+    background-color: #e9ecef;
+    min-height: 200px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 0.3rem;
+    text-align: center;
+    color: #6c757d;
+    font-weight: bold;
+}
+
+.bg-hero {
+    background: url('https://picsum.photos/1200/500?random=1') no-repeat center center;
+    background-size: cover;
+    min-height: 400px;
+}
